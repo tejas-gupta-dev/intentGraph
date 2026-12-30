@@ -134,4 +134,5 @@ The server calls `POST https://api.adaptionlabs.ai/api/v1/responses` with bearer
 Official references: [Adaption Inference Stacks quickstart](https://docs.adaptionlabs.ai/inference-stacks/quickstart/) and [Responses API](https://docs.adaptionlabs.ai/api/resources/responses/methods/create).
 #   i n t e n t G r a p h  
  #   i n t e n t G r a p h  
+ #   i n t e n t G r a p h  
  
