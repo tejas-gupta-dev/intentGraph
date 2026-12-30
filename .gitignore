@@ -1,0 +1,9 @@
+node_modules\ndist\n.env\n*.log
+
+data/
+.env
+node_modules/
+.env
+dist/
+*.sqlite
+*.db

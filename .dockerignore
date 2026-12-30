@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.env
+data
+backups
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

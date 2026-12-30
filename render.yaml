@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: intentgraph-x
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: intentgraph-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_PATH
+        value: /app/data/intentgraph.sqlite
+      - key: APP_PASSWORD
+        sync: false
